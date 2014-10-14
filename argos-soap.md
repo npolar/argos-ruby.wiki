@@ -1,7 +1,8 @@
 ###Authentication
 Either set your credentials on the command line
-`$ argos-soap --operation=getPlatformList --username=myusername --password=mypassword`
-  
+```sh
+$ argos-soap --operation=getPlatformList --username=myusername --password=mypassword`
+```  
 Or set environmental variables `ARGOS_SOAP_USERNAME` and `ARGOS_SOAP_PASSWORD`
 
 ### Data
@@ -19,14 +20,20 @@ Or set environmental variables `ARGOS_SOAP_USERNAME` and `ARGOS_SOAP_PASSWORD`
 
 ### More
 **Select program(s)**
+```sh
 $ argos-soap --operation getXml --programNumber 9660
+```
 
+```sh
 **Select platformId(s)**
 $ argos-soap --operation getXml --platformId 81308
+```
 
 **List operations**
 The ``argos-soap`` command supports the full list of operations supported by the SOAP web service.
-  $ argos-soap --operations
+```sh
+$ argos-soap --operations
+```
 ```json
 ["getCsv","getStreamXml","getKml","getXml","getXsd","getPlatformList","getObsCsv","getObsXml"]
 ``
