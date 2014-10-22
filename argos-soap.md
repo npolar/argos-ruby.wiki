@@ -1,3 +1,27 @@
+```
+$ argos-soap operation [options]
+        --debug                      Debug (alias for --log-level=0)
+        --date=isodate               Set period to one day
+    -f, --format=format              { json | xml | text | raw }
+    -o, --operation=operation        { getCsv | getStreamXml | getKml | getXml | getXsd | getPlatformList | getObsCsv | getObsXml }
+        --log-level=level            Log level
+        --nbDaysFromNow=days         Set number of days
+        --startDate=dateTime         Set period start
+        --endDate=dateTime           Set period end
+        --operations                 List operations
+        --platforms                  List platforms
+        --programs                   List programs
+        --programNumber=program1,program2
+                                     Set programNumber(s)
+        --platformId=platform1,platform2
+                                     Set platformId(s)
+        --services                   Services (from WSDL)
+        --username=username          Set username
+        --password=password          Set passord
+        --download=archive           Download
+```
+
+
 ###Authentication
 Either set your credentials on the command line
 ```sh
