@@ -1,5 +1,6 @@
 ```
-$ argos-soap operation [options]
+$ argos-soap --help
+argos-soap operation [options]
         --debug                      Debug (alias for --log-level=0)
         --date=isodate               Set period to one day
     -f, --format=format              { json | xml | text | raw }
@@ -20,7 +21,6 @@ $ argos-soap operation [options]
         --password=password          Set passord
         --download=archive           Download
 ```
-
 
 ###Authentication
 Either set your credentials on the command line
