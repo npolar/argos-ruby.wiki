@@ -4,3 +4,4 @@
 
 ### Sensor data decoders
 * [[NorthStar4BytesDecoder]]
+* [[KiwiSat303Decoder]]
