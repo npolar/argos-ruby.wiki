@@ -1,5 +1,5 @@
 ```json
-➜  argos-ruby git:(master) ✗ rspec spec/argos/kiwisat303_decoder_spec.rb
+➜  argos-ruby git:(master) ✗ rspec spec/argos/kiwisat303_decoder_spec.rb     
 
 Argos::KiwiSat303Decoder
   #data
@@ -31,7 +31,7 @@ Argos::KiwiSat303Decoder
     Hex arrays when sensor_data_format != "hex" raises ArgumentError
     invalid hex should raise ArgumentError
 
-Finished in 0.00387 seconds (files took 0.08833 seconds to load)
+Finished in 0.00387 seconds (files took 0.08405 seconds to load)
 13 examples, 0 failures
 Coverage report generated for RSpec to /home/ch/github.com/argos-ruby/coverage. 153 / 508 LOC (30.12%) covered.
 
