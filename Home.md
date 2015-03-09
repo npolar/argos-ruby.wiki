@@ -1,6 +1,6 @@
-Command-line tools
+### Command-line tools
 * [[argos-ascii]]
 * [[argos-soap]]
 
-Sensor data decoders
+### Sensor data decoders
 * [[NorthStar4BytesDecoder]]
