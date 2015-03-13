@@ -1,11 +1,12 @@
-```json
+```json➜  argos-ruby git:(master) ✗ rspec spec/argos/kiwisat303_decoder_spec.rb
+
 Argos::KiwiSat303Decoder
   #data
     message type 0
       #sensor_data
         should eq [27, 150, 201]
       #data
-        should eq {:message_type=>0, :voltage=>3.536, :transmissions=>3200, :temperature=>13.0, :schedule=>"A"}
+        should eq {:message_type=>0, :battery_voltage=>3.536, :transmissions=>3200, :temperature=>13.0, :schedule=>"A"}
       #schedule 1
         should eq "A"
       #binary_sensor_data
@@ -16,7 +17,7 @@ Argos::KiwiSat303Decoder
         should eq 13.0
       #transmissions
         should eq 3200
-      #voltage
+      #battery_voltage
         should eq 3.536
     message type 2
       #sensor_data (from hex string "464F96C20F98CD8BE2C02FE5D56BC9DFE6A0D836876F2796443FF8")
@@ -43,9 +44,6 @@ Argos::KiwiSat303Decoder
     Hex arrays when sensor_data_format != "hex" raises ArgumentError
     invalid hex should raise ArgumentError
 
-Finished in 0.00502 seconds (files took 0.08497 seconds to load)
+Finished in 0.00511 seconds (files took 0.08552 seconds to load)
 19 examples, 0 failures
-Coverage report generated for RSpec to /home/ch/github.com/argos-ruby/coverage. 168 / 524 LOC (32.06%) covered.
-
-
 ```
