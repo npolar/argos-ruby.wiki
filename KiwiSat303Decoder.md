@@ -1,4 +1,5 @@
-```json➜  argos-ruby git:(master) ✗ rspec spec/argos/kiwisat303_decoder_spec.rb
+```json
+➜  argos-ruby git:(master) ✗ rspec spec/argos/kiwisat303_decoder_spec.rb
 
 Argos::KiwiSat303Decoder
   #data
