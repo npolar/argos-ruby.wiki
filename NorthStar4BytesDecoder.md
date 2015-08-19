@@ -39,7 +39,7 @@ Blake Henke, North Star:
 
 Negative numbers conversion: complement (flip) the 8-bit byte string, add 1, and set to negative
 
-Example query [Temperature data of Argos platform 83287](http://api.npolar.no/tracking/?q=&fields=measured,type,platform,latitude,longitude,individual,sensor_data&filter-sensor_data=02&limit=1000&format=csv&filter-platform=83287&sort=measured+desc&filter-technology=argos) (CSV)
+Example query [Temperature data of Argos platform 83287](http://api.npolar.no/tracking/svalbard-rock-ptarmigan?q=&fields=measured,type,platform,latitude,longitude,individual,sensor_data&filter-sensor_data=02&limit=1000&format=csv&filter-platform=83287&sort=measured+desc&filter-technology=argos) (CSV)
 ```
 measured	platform	latitude	longitude	individual	sensor_data
 2009-04-06T22:07:11Z	ds	83287	35.771	-78.849	10	02|174|20|184
@@ -52,4 +52,4 @@ measured	platform	latitude	longitude	individual	sensor_data
 2009-04-06T15:20:18Z	ds	83287			10	02|175|21|184
 2009-04-06T15:20:17Z	diag	83287	36.999	-85.3	10	02|175|21|184
 ```
-The same data as [JSON Array](http://api.npolar.no/tracking/?q=&fields=measured,type,platform,latitude,longitude,individual,sensor_data&filter-sensor_data=02&limit=1000&format=json&variant=array&filter-platform=83287&sort=measured+desc&filter-technology=argos)
+The same data as [JSON Array](http://api.npolar.no/tracking/svalbard-rock-ptarmigan?q=&fields=measured,type,platform,latitude,longitude,individual,sensor_data&filter-sensor_data=02&limit=1000&format=json&variant=array&filter-platform=83287&sort=measured+desc&filter-technology=argos)
